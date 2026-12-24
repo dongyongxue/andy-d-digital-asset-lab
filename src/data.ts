@@ -128,8 +128,8 @@ export const stats: Stat[] = [
     accent: true
   },
   {
-    code: "ADB-IP-93",
-    value: "5 / 93",
+    code: "ADB-IP-MUSIC",
+    value: "14 / 286",
     label: copy("AI数字音乐专辑 / 歌曲", "AI music albums / songs", "AIデジタル音楽アルバム / 楽曲")
   },
   {
@@ -185,7 +185,7 @@ export const assetClasses: AssetClass[] = [
     code: "ADB-CONTENT-001",
     title: copy("内容资产", "Content Asset", "コンテンツ資産"),
     signal: copy("公众号、视频号、微博、小红书、抖音、Facebook、X、AI音乐与数字分身网站", "WeChat OA, Channels, Weibo, Xiaohongshu, Douyin, Facebook, X, AI music and avatar website", "WeChat公式、動画号、Weibo、小紅書、Douyin、Facebook、X、AI音楽、デジタル分身サイト"),
-    proof: "5 / 93"
+    proof: "14 / 286"
   },
   {
     code: "ADB-CAPITAL-001",
@@ -282,7 +282,7 @@ export const cases: CaseStudy[] = [
     category: copy("个人IP", "Personal IP", "個人IP"),
     title: copy("观星纪.StarEpoch数字资产", "StarEpoch Digital Asset System", "StarEpochデジタル資産システム"),
     role: copy("制作个人数字分身网站、运营个人公众号、创作AI音乐并实践Agent工作流", "Built digital avatar site, operated official account, created AI music and practiced agent workflows", "個人デジタル分身サイト、公式アカウント運営、AI音楽制作、Agentワークフロー実践"),
-    signal: "5 albums / 93 songs / Codex + OpenClaw + Hermes",
+    signal: "14 albums / 286 songs / Codex + OpenClaw + Hermes",
     asset: copy("个人IP、数字人、公众号、AI音乐、知识库、Agent与自动化工作流统一沉淀。", "Personal IP, digital avatar, official account, AI music, knowledge base, agents and automation workflows as one asset system.", "個人IP、デジタルアバター、公式アカウント、AI音楽、ナレッジベース、Agent、自動化を一体の資産体系として蓄積。")
   }
 ];
@@ -452,3 +452,4 @@ export const collaboration: Copy[] = [
   copy("AI Agent、知识库与自动化工作流落地", "AI agents, knowledge bases and automation workflows", "AI Agent、ナレッジベース、自動化ワークフローの実装"),
   copy("新媒体矩阵、MCN、直播电商与国际社媒渠道", "Social media matrix, MCN, live commerce and international channels", "新媒体マトリクス、MCN、ライブコマース、国際SNSチャネル")
 ];
+
