@@ -9,13 +9,13 @@
   "theme_color": "#090b0d",
   "icons": [
     {
-      "src": "/favicon.png?v=black1226",
+      "src": "/favicon.png?v=clean1226",
       "sizes": "256x256",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/andy-home-icon.png?v=black1226",
+      "src": "/andy-home-icon.png?v=clean1226",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
