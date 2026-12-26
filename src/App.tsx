@@ -211,9 +211,9 @@ const pageCopy = {
     wechatAlt: "Andy D 微信二维码",
     wechatTitle: "个人微信",
     wechatText: "扫码连接 Andy D",
-    starepochAlt: "观星纪公众号二维码",
-    starepochTitle: "观星纪.StarEpoch",
-    starepochText: "公众号与内容资产入口",
+    starepochAlt: "Vein Notes 公众号二维码",
+    starepochTitle: "Vein Notes",
+    starepochText: "微信公众号 · 循环经济与产业观察",
     albumCta: "昀赫音乐 · 数字专辑",
     notionCta: "RRRS / Notion"
     ,
@@ -273,9 +273,9 @@ const pageCopy = {
     wechatAlt: "Andy D WeChat QR code",
     wechatTitle: "Personal WeChat",
     wechatText: "Scan to connect with Andy D",
-    starepochAlt: "StarEpoch official account QR code",
-    starepochTitle: "StarEpoch Official Account",
-    starepochText: "Official account and content asset portal",
+    starepochAlt: "Vein Notes WeChat official account QR code",
+    starepochTitle: "Vein Notes",
+    starepochText: "WeChat official account · Circular economy and industry insights",
     albumCta: "YUN H · Albums",
     notionCta: "RRRS / Notion"
     ,
@@ -335,9 +335,9 @@ const pageCopy = {
     wechatAlt: "Andy D WeChat QRコード",
     wechatTitle: "個人WeChat",
     wechatText: "スキャンしてAndy Dとつながる",
-    starepochAlt: "StarEpoch公式アカウントQRコード",
-    starepochTitle: "StarEpoch公式アカウント",
-    starepochText: "公式アカウントとコンテンツ資産入口",
+    starepochAlt: "Vein Notes WeChat公式アカウントQRコード",
+    starepochTitle: "Vein Notes",
+    starepochText: "WeChat公式アカウント · 循環経済と産業動向",
     albumCta: "YUN H · デジタルアルバム",
     notionCta: "RRRS / Notion"
     ,
@@ -2024,9 +2024,9 @@ function App() {
                   </div>
                 </article>
                 <article className="qr-specimen">
-                  <img src="./starepoch-qr.jpg" alt={copy.starepochAlt} />
+                  <img src="./vein-notes-qr.png" alt={copy.starepochAlt} />
                   <div>
-                    <span>ADB-STAREPOCH-QR</span>
+                    <span>ADB-VEIN-NOTES-QR</span>
                     <strong>{copy.starepochTitle}</strong>
                     <p>{copy.starepochText}</p>
                   </div>
@@ -2070,4 +2070,5 @@ function App() {
 }
 
 export default App;
+
 
