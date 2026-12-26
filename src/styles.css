@@ -3824,3 +3824,16 @@ h3 {
 @media(max-width:760px){ .public-directory { margin-top:36px; padding-top:24px; } .directory-websites {grid-template-columns:1fr;} .platform-grid-list {grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;} .platform-chip {min-height:70px;} }
 @media(max-width:360px){ .platform-grid-list {grid-template-columns:repeat(3,minmax(0,1fr));} }
 
+
+
+/* Mobile-lite: retain the layout and content, avoid costly WebKit compositing. */
+.mobile-lite, .mobile-lite * {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  animation: none !important;
+  will-change: auto !important;
+}
+.mobile-lite .topbar { background: rgba(249, 247, 240, 0.97) !important; }
+.mobile-lite .starfall-system, .mobile-lite .visual-stage, .mobile-lite .living-system { display: none !important; }
+.mobile-lite .portrait-card img, .mobile-lite .brand-logo img, .mobile-lite .ip-inline-badge img { filter: none !important; }
+.mobile-lite .protagonist-core, .mobile-lite .core-ring { filter: none !important; }
