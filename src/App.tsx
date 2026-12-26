@@ -376,7 +376,7 @@ const socialPlatforms: PublicPlatform[] = [
       "ja": "動画号"
     },
     "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20aria-hidden%3D%22true%22%20focusable%3D%22false%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23E78A24%22%20stroke-width%3D%221.65%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%209c-2.6-3.4-7-3.5-8.5-.7C.9%2013%207%2017%2012%2015c5%202%2011.1-2%208.5-6.7C19%205.5%2014.6%205.6%2012%209Z%22%2F%3E%3Cpath%20d%3D%22M9%2010.6%2012%209l3%201.6M9%2013.4l3%201.6%203-1.6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
-    "href": "https://stargaze.asia/yunh-wechat-channels.jpeg"
+    "href": "https://music.stargaze.asia/yunh-wechat-channels.jpeg"
   },
   {
     "id": "Weibo",
@@ -450,7 +450,7 @@ const musicPlatforms: PublicPlatform[] = [
       "en": "Qishui Music",
       "ja": "Qishui Music"
     },
-    "src": "https://stargaze.asia/platform-qishui.webp"
+    "src": "https://music.stargaze.asia/platform-qishui.webp"
   },
   {
     "id": "QQ Music",
@@ -459,7 +459,7 @@ const musicPlatforms: PublicPlatform[] = [
       "en": "QQ Music",
       "ja": "QQ Music"
     },
-    "src": "https://stargaze.asia/platform-qqmusic.webp"
+    "src": "https://music.stargaze.asia/platform-qqmusic.webp"
   },
   {
     "id": "NetEase Cloud Music",
@@ -477,7 +477,7 @@ const musicPlatforms: PublicPlatform[] = [
       "en": "Kugou Music",
       "ja": "Kugou Music"
     },
-    "src": "https://stargaze.asia/platform-kugou.webp"
+    "src": "https://music.stargaze.asia/platform-kugou.webp"
   },
   {
     "id": "Kuwo Music",
@@ -495,7 +495,7 @@ const musicPlatforms: PublicPlatform[] = [
       "en": "Ximalaya",
       "ja": "Ximalaya"
     },
-    "src": "https://stargaze.asia/platform-ximalaya.webp"
+    "src": "https://music.stargaze.asia/platform-ximalaya.webp"
   },
   {
     "id": "Apple Music",
@@ -586,7 +586,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-kicker">DIGITAL NETWORK / OFFICIAL CHANNELS</p>
     <h3>{labels.title}</h3>
     <div className="directory-websites" aria-label={labels.websites}>
-      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><Music2 size={22}/><span><strong>{labels.music}</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a>
+      <a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><Music2 size={22}/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
       <a href="https://astralnotes.art/" target="_blank" rel="noopener noreferrer"><Leaf size={22}/><span><strong>{labels.incense}</strong><small>astralnotes.art</small></span><ArrowUpRight size={15}/></a>
       <a href="https://astralnotes.art/research/" target="_blank" rel="noopener noreferrer"><Globe2 size={22}/><span><strong>{labels.research}</strong><small>astralnotes.art/research</small></span><ArrowUpRight size={15}/></a>
     </div>
@@ -1741,7 +1741,7 @@ function App() {
                   {copy.primaryCta}
                   <ArrowUpRight size={18} />
                 </a>
-                <a className="button" href="https://stargaze.asia/#albums" target="_blank" rel="noreferrer">
+                <a className="button" href="https://music.stargaze.asia/#albums" target="_blank" rel="noreferrer">
                   {copy.secondaryCta}
                   <Link2 size={18} />
                 </a>
@@ -2033,7 +2033,7 @@ function App() {
                 </article>
               </div>
               <div className="closing-actions">
-                <a className="closing-link" href="https://stargaze.asia/#albums" target="_blank" rel="noreferrer">
+                <a className="closing-link" href="https://music.stargaze.asia/#albums" target="_blank" rel="noreferrer">
                   {copy.albumCta}
                   <ArrowUpRight size={18} />
                 </a>
