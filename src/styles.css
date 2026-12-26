@@ -3837,3 +3837,15 @@ h3 {
 .mobile-lite .starfall-system, .mobile-lite .visual-stage, .mobile-lite .living-system { display: none !important; }
 .mobile-lite .portrait-card img, .mobile-lite .brand-logo img, .mobile-lite .ip-inline-badge img { filter: none !important; }
 .mobile-lite .protagonist-core, .mobile-lite .core-ring { filter: none !important; }
+
+
+/* Lightweight motion and direct social directory navigation. */
+.hero-social-link { display: inline-flex; align-items: center; gap: 5px; margin: 0 0 15px; color: var(--cool-strong); font-size: 13px; font-weight: 700; text-decoration: none; }
+.hero-social-link:hover { text-decoration: underline; }
+#social-platforms { scroll-margin-top: 100px; }
+@keyframes mobile-soft-reveal { from { opacity: .58; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes mobile-logo-breathe { 0%,100% { opacity: 1; } 50% { opacity: .76; } }
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-lite .hero-copy.mobile-entered, .mobile-lite .portrait-system.mobile-entered, .mobile-lite .section-heading.mobile-entered, .mobile-lite .public-directory.mobile-entered h3 { animation: mobile-soft-reveal .68s cubic-bezier(.2,.65,.3,1) !important; }
+  .mobile-lite .brand-logo img { animation: mobile-logo-breathe 3.4s ease-in-out 3 !important; }
+}
