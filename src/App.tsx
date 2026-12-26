@@ -123,7 +123,7 @@ function AnimatedNumber({ value }: { value: string }) {
       return `${spec.prefix}${fixed}${spec.suffix}`;
     };
 
-    if (prefersReducedMotion) {
+    if (prefersReducedMotion || isMobileMotionDevice()) {
       numberRef.current.textContent = format(spec.to);
       return;
     }
@@ -1680,8 +1680,8 @@ function App() {
   const progressLabel = `${Math.round(progress * 100).toString().padStart(2, "0")}%`;
 
   return (
-    <main className="app-shell" lang={languageHtml[lang]}>
-      <CinematicStarfall activeStage={activeStage} />
+    <main className={`app-shell${mobileMotion ? " mobile-lite" : ""}`} lang={languageHtml[lang]}>
+      {!mobileMotion && <CinematicStarfall activeStage={activeStage} />}
       <header className="topbar">
         <a className="brand-mark" href="#top" aria-label="Andy D Digital Asset Lab">
           <span className="brand-logo">
