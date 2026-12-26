@@ -3849,3 +3849,35 @@ h3 {
   .mobile-lite .hero-copy.mobile-entered, .mobile-lite .portrait-system.mobile-entered, .mobile-lite .section-heading.mobile-entered, .mobile-lite .public-directory.mobile-entered h3 { animation: mobile-soft-reveal .68s cubic-bezier(.2,.65,.3,1) !important; }
   .mobile-lite .brand-logo img { animation: mobile-logo-breathe 3.4s ease-in-out 3 !important; }
 }
+
+
+/* Responsive content rail: avoid min-content expansion and clipped CJK headings. */
+@media (max-width: 980px) {
+  html, body, .app-shell, .story, .scene { width: 100%; max-width: 100%; min-width: 0; }
+  .scene { grid-template-columns: minmax(0, 1fr); padding-inline: 18px; }
+  .content { width: 100%; max-width: 100%; min-width: 0; }
+  .content > *, .hero-grid > *, .cases-heading > *, .trust-layout > *, .timeline > *, .timeline-item > *, .research-grid > *, .proof-grid > *, .asset-grid > *, .venture-grid > *, .role-grid > *, .skill-grid > *, .stats-grid > *, .contact-matrix > *, .contact-ledger > *, .collab-grid > *, .directory-websites > *, .platform-grid-list > * { min-width: 0; max-width: 100%; }
+  .hero-grid, .cases-heading, .trust-layout, .timeline, .timeline-item, .contact-matrix, .contact-matrix .contact-ledger, .role-grid, .collab-grid, .starepoch-title { grid-template-columns: minmax(0, 1fr); }
+  .app-shell h2 { max-width: 100%; min-width: 0; white-space: pre-line; word-break: normal; overflow-wrap: anywhere; line-height: 1.12; }
+  .app-shell h2.starepoch-title { white-space: normal; }
+  .app-shell h3, .app-shell .eyebrow, .section-heading p, .case-index p, .timeline-item p, .timeline-item strong, .research-card p, .closing-panel p { max-width: 100%; min-width: 0; word-break: normal; overflow-wrap: anywhere; }
+  .section-heading, .case-index, .timeline-item, .research-card, .proof-card, .asset-specimen, .venture-card, .role-card, .skill-card, .qr-specimen { width: 100%; min-width: 0; max-width: 100%; }
+  .block-meta, .case-index div { flex-wrap: wrap; }
+  .portrait-card, .identity-ledger { max-width: 100%; }
+  .starepoch-title > .starepoch-title-main { flex-wrap: wrap; }
+}
+@media (max-width: 720px) {
+  .research-grid, .skill-grid, .directory-websites, .closing-actions, .contact-matrix .closing-actions, .more-note { grid-template-columns: minmax(0, 1fr); }
+  .app-shell h2 { font-size: clamp(28px, 7.8vw, 43px); }
+}
+@media (max-width: 520px) {
+  .stats-grid { grid-template-columns: minmax(0, 1fr); }
+  .app-shell h2 { font-size: clamp(26px, 7.8vw, 36px); }
+  .app-shell .eyebrow { font-size: 11px; line-height: 1.45; letter-spacing: .1em; }
+  .app-shell h3 { line-height: 1.22; }
+  .hero-actions { max-width: 100%; }
+  .stat-card strong.long-value, .stat-card strong.extra-long-value { font-size: clamp(34px, 10vw, 52px); }
+}
+@media (max-width: 360px) {
+  .contact-matrix .qr-specimen { grid-template-columns: minmax(0, 1fr); }
+}
