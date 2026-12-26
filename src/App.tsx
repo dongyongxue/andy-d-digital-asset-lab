@@ -348,7 +348,7 @@ const pageCopy = {
 
 
 type PublicPlatform = { id: string; label: Copy; src: string; href?: string };
-const socialPlatforms: PublicPlatform[] = [
+const socialPlatforms: PublicPlatform[] = [ {id:"Today Headlines",label:{cn:"今日头条",en:"Toutiao",ja:"今日頭条"},src:"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%23E63231%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22800%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%2224%22%20y%3D%2220%22%3E%E4%BB%8A%E6%97%A5%3C%2Ftext%3E%3Ctext%20x%3D%2224%22%20y%3D%2239%22%3E%E5%A4%B4%E6%9D%A1%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"}, {id:"Vein Notes",label:{cn:"微信公众号",en:"WeChat Official",ja:"WeChat公式"},src:"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cg%20fill%3D%22%2308B85E%22%3E%3Cpath%20d%3D%22M5%2020C5%2010%2014%205%2024%205c9%200%2016%205%2018%2012-2-1-5-1-7-1-11%200-19%207-19%2016l-5%204%201-7C8%2027%205%2024%205%2020Z%22%2F%3E%3Cpath%20d%3D%22M21%2031c0-7%206-13%2014-13s13%205%2013%2012c0%205-3%209-7%2011l1%205-6-3c-8%201-15-4-15-12Z%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23fff%22%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2216%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2216%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2228%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2228%22%20r%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",href:"https://andy.stargaze.asia/vein-notes-qr.png"},
   {
     "id": "REDnote",
     "label": {
@@ -582,7 +582,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     const body = <><img src={item.src} alt="" loading="lazy" decoding="async"/><span>{name}</span></>;
     return item.href ? <a className="platform-chip is-linked" key={item.id} href={item.href} target="_blank" rel="noopener noreferrer" aria-label={item.id === "WeChat Channels" ? labels.channels : name}>{body}</a> : <span className="platform-chip" key={item.id}>{body}</span>;
   };
-  return <section className="public-directory" aria-label={labels.title}>
+  return <section id="social-platforms" className="public-directory" aria-label={labels.title}>
     <p className="directory-kicker">DIGITAL NETWORK / OFFICIAL CHANNELS</p>
     <h3>{labels.title}</h3>
     <div className="directory-websites" aria-label={labels.websites}>
@@ -1523,7 +1523,7 @@ function App() {
   const starepochVideoRef = useRef<HTMLVideoElement | null>(null);
   const activeStage = useActiveStage();
   useMobilePullRefreshGuard();
-  useMotionSystem(setProgress);
+  useMotionSystem(setProgress); useEffect(() => { if (!mobileMotion || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return; const observer = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("mobile-entered"); observer.unobserve(entry.target); } }); }, { threshold: 0.12 }); document.querySelectorAll(".hero-copy, .portrait-system, .section-heading, .public-directory").forEach((el) => observer.observe(el)); return () => observer.disconnect(); }, [mobileMotion]);
 
   useEffect(() => {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1736,7 +1736,7 @@ function App() {
               <p className="hero-label reveal">{copy.heroLabel}</p>
               <p className="hero-text reveal">{copy.heroText}</p>
               <p className="manifesto-line reveal">{copy.manifesto}</p>
-              <div className="hero-actions reveal">
+              <a className="hero-social-link" href="#social-platforms">{lang === "cn" ? "社交媒体与内容矩阵" : lang === "ja" ? "SNS・コンテンツ" : "Social & content channels"} <ArrowUpRight size={14}/></a><div className="hero-actions reveal">
                 <a className="button primary" href="#signals">
                   {copy.primaryCta}
                   <ArrowUpRight size={18} />
