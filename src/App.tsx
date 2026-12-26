@@ -159,7 +159,7 @@ function AnimatedNumber({ value }: { value: string }) {
 
 const pageCopy = {
   cn: {
-    heroLabel: "董昀赫 / Andy D / 观星纪.StarEpoch",
+    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
     heroTitle: "价值，不只是经历，\n而是可量化的资产。",
     heroText: "我把20年品牌、市场、产业、渠道、公益、内容、AI与项目投资经验，编码成一条可展示、可验证、可增长、可合作转化的个人价值链。",
     manifesto: "每个数据、项目、IP和Agent都是一个资产切片：不是静态简历，而是持续生长的数字生命体。",
@@ -221,7 +221,7 @@ const pageCopy = {
     identityHash: "哈希: 0xADB-GENESIS-STAREPOCH-1984-2026"
   },
   en: {
-    heroLabel: "Dong Yunhe / Andy D / StarEpoch",
+    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
     heroTitle: "Value is not a resume.\nIt is a measurable asset system.",
     heroText: "I encode 20 years of brand, market, industry, channel, public welfare, content, AI and venture experience into a personal value chain that can be displayed, verified, scaled and converted into collaboration.",
     manifesto: "Every metric, project, IP and agent is an asset slice: not a static resume, but a living digital organism.",
@@ -283,7 +283,7 @@ const pageCopy = {
     identityHash: "Hash: 0xADB-GENESIS-STAREPOCH-1984-2026"
   },
   ja: {
-    heroLabel: "董昀赫 / Andy D / StarEpoch",
+    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
     heroTitle: "価値は履歴ではない。\n測定可能な資産システムである。",
     heroText: "20年にわたるブランド、マーケティング、産業、チャネル、公益、コンテンツ、AI、プロジェクト投資の経験を、表示・検証・成長・協業転換できる個人価値チェーンとして编码しています。",
     manifesto: "すべてのデータ、プロジェクト、IP、Agentは資産の断片です。静的な履歴書ではなく、成長し続けるデジタル生命体です。",
