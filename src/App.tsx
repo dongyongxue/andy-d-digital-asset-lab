@@ -586,11 +586,11 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-kicker">DIGITAL NETWORK / OFFICIAL CHANNELS</p>
     <h3>{labels.title}</h3>
     <div className="directory-websites" aria-label={labels.websites}>
-      <a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><Music2 size={22}/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
+      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><Sparkles size={22}/><span><strong>{lang === "cn" ? "观星纪 B 面平台" : "ATLAS CHRONICLE"}</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a><a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><Music2 size={22}/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
       <a href="https://astralnotes.art/" target="_blank" rel="noopener noreferrer"><Leaf size={22}/><span><strong>{labels.incense}</strong><small>astralnotes.art</small></span><ArrowUpRight size={15}/></a>
-      <a href="https://astralnotes.art/research/" target="_blank" rel="noopener noreferrer"><Globe2 size={22}/><span><strong>{labels.research}</strong><small>astralnotes.art/research</small></span><ArrowUpRight size={15}/></a>
+      
     </div>
-    <p className="directory-subtitle">{labels.social}</p>
+    <p className="directory-subtitle"><a href="https://astralnotes.art/research/" target="_blank" rel="noopener noreferrer">{labels.research} · astralnotes.art/research</a></p><p className="directory-subtitle">{labels.social}</p>
     <div className="platform-grid-list">{socialPlatforms.map(icon)}</div>
     <p className="directory-subtitle">{labels.platforms}</p>
     <div className="platform-grid-list">{musicPlatforms.map(icon)}</div>
