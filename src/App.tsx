@@ -594,6 +594,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <div className="platform-grid-list">{socialPlatforms.map(icon)}</div>
     <p className="directory-subtitle">{labels.platforms}</p>
     <p className="artist-credentials" style={{fontSize:"13px",lineHeight:1.65,opacity:.85,margin:"8px 0 14px",overflowWrap:"anywhere"}}>{lang === "cn" ? "腾讯音乐签约音乐人 · 网易云音乐签约音乐人 · 汽水音乐签约音乐人 · QQ音乐签约音乐人" : lang === "ja" ? "契約アーティスト：Tencent Music・NetEase Cloud Music・Qishui Music・QQ Music" : "Signed artist · Tencent Music · NetEase Cloud Music · Qishui Music · QQ Music"}</p>
+    <div style={{margin:"0 0 12px"}}><a href="https://y.qq.com/n/ryqq_v2/singer/002MkCRk48Lt3i" target="_blank" rel="noopener noreferrer" style={{display:"inline-flex",alignItems:"center",gap:"4px",fontSize:"12px",lineHeight:1.5,color:"inherit",opacity:.9,textDecoration:"none",border:"1px solid currentColor",borderRadius:"999px",padding:"3px 8px",whiteSpace:"nowrap"}}><BadgeCheck size={14} aria-hidden="true"/>{lang === "cn" ? "认证信息" : lang === "ja" ? "認証情報" : "Verification"}</a></div>
     <div className="platform-grid-list">{musicPlatforms.map(icon)}</div>
   </section>;
 }
