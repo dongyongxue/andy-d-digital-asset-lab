@@ -593,6 +593,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-subtitle"><a href="https://astralnotes.art/research/" target="_blank" rel="noopener noreferrer">{labels.research} · astralnotes.art/research</a></p><p className="directory-subtitle">{labels.social}</p>
     <div className="platform-grid-list">{socialPlatforms.map(icon)}</div>
     <p className="directory-subtitle">{labels.platforms}</p>
+    <p className="artist-credentials" style={{fontSize:"13px",lineHeight:1.65,opacity:.85,margin:"8px 0 14px",overflowWrap:"anywhere"}}>{lang === "cn" ? "腾讯音乐签约音乐人 · 网易云音乐签约音乐人 · 汽水音乐签约音乐人 · QQ音乐签约音乐人" : lang === "ja" ? "契約アーティスト：Tencent Music・NetEase Cloud Music・Qishui Music・QQ Music" : "Signed artist · Tencent Music · NetEase Cloud Music · Qishui Music · QQ Music"}</p>
     <div className="platform-grid-list">{musicPlatforms.map(icon)}</div>
   </section>;
 }
