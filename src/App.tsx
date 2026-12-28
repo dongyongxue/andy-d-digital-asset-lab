@@ -65,7 +65,7 @@ const navItems: Array<{ id: string; label: Copy }> = [
   { id: "cases", label: { cn: "案例", en: "Cases", ja: "事例" } },
   { id: "capital", label: { cn: "项目", en: "Projects", ja: "プロジェクト" } },
   { id: "trust", label: { cn: "履历", en: "Career", ja: "経歴" } },
-  { id: "starepoch", label: { cn: "观星纪", en: "StarEpoch", ja: "StarEpoch" } }
+  { id: "starepoch", label: { cn: "ATLAS CHRONICLE", en: "ATLAS CHRONICLE", ja: "ATLAS CHRONICLE" } }
 ];
 
 const languageHtml: Record<Lang, string> = {
@@ -159,7 +159,7 @@ function AnimatedNumber({ value }: { value: string }) {
 
 const pageCopy = {
   cn: {
-    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
+    heroLabel: "ATLAS CHRONICLE · Vein Notes · ASTRAL NOTES",
     heroTitle: "价值，不只是经历，\n而是可量化的资产。",
     heroText: "我把20年品牌、市场、产业、渠道、公益、内容、AI与项目投资经验，编码成一条可展示、可验证、可增长、可合作转化的个人价值链。",
     manifesto: "每个数据、项目、IP和Agent都是一个资产切片：不是静态简历，而是持续生长的数字生命体。",
@@ -186,12 +186,12 @@ const pageCopy = {
     sourceLabel: "公开报道",
     moreCases: "以上为代表性案例，更多品牌、城市循环、数字产品、渠道与个人IP项目正在持续沉淀。",
     morePortfolio: "以上为部分项目投资与项目经历，更多项目可在合作沟通中按行业和目标进一步展开。",
-    starName: "观星纪，",
-    starAria: "观星纪数字IP视觉资产",
+    starName: "ATLAS CHRONICLE，",
+    starAria: "ATLAS CHRONICLE 数字IP视觉资产",
     starLineA: "是个人IP与",
     starLineB: "数字资产入口。",
     starPills: [
-      "观星纪.StarEpoch",
+      "ATLAS CHRONICLE",
       "数字分身",
       "14张专辑",
       "286首歌曲",
@@ -221,7 +221,7 @@ const pageCopy = {
     identityHash: "哈希: 0xADB-GENESIS-STAREPOCH-1984-2026"
   },
   en: {
-    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
+    heroLabel: "ATLAS CHRONICLE · Vein Notes · ASTRAL NOTES",
     heroTitle: "Value is not a resume.\nIt is a measurable asset system.",
     heroText: "I encode 20 years of brand, market, industry, channel, public welfare, content, AI and venture experience into a personal value chain that can be displayed, verified, scaled and converted into collaboration.",
     manifesto: "Every metric, project, IP and agent is an asset slice: not a static resume, but a living digital organism.",
@@ -248,12 +248,12 @@ const pageCopy = {
     sourceLabel: "Public record",
     moreCases: "The above are representative cases. More brand, circular economy, digital product, channel and personal IP projects are continuously archived.",
     morePortfolio: "These are selected project investment and operating experiences. More can be expanded by industry and collaboration objective.",
-    starName: "StarEpoch,",
-    starAria: "StarEpoch digital IP visual asset",
+    starName: "ATLAS CHRONICLE,",
+    starAria: "ATLAS CHRONICLE digital IP visual asset",
     starLineA: "the front door to",
     starLineB: "personal digital assets.",
     starPills: [
-      "StarEpoch",
+      "ATLAS CHRONICLE",
       "Digital Avatar",
       "14 Albums",
       "286 Songs",
@@ -283,7 +283,7 @@ const pageCopy = {
     identityHash: "Hash: 0xADB-GENESIS-STAREPOCH-1984-2026"
   },
   ja: {
-    heroLabel: "观星纪 · Vein Notes · ASTRAL NOTES",
+    heroLabel: "ATLAS CHRONICLE · Vein Notes · ASTRAL NOTES",
     heroTitle: "価値は履歴ではない。\n測定可能な資産システムである。",
     heroText: "20年にわたるブランド、マーケティング、産業、チャネル、公益、コンテンツ、AI、プロジェクト投資の経験を、表示・検証・成長・協業転換できる個人価値チェーンとして编码しています。",
     manifesto: "すべてのデータ、プロジェクト、IP、Agentは資産の断片です。静的な履歴書ではなく、成長し続けるデジタル生命体です。",
@@ -310,12 +310,12 @@ const pageCopy = {
     sourceLabel: "公開報道",
     moreCases: "以上は代表的なケースです。さらに多くのブランド、都市循環、デジタルプロダクト、チャネル、個人IPプロジェクトが継続的に蓄積されています。",
     morePortfolio: "以上は一部のプロジェクト投資・運営経験です。より多くの案件は業界と協業目的に応じて展開できます。",
-    starName: "StarEpoch、",
-    starAria: "StarEpochデジタルIP視覚資産",
+    starName: "ATLAS CHRONICLE、",
+    starAria: "ATLAS CHRONICLE デジタルIP視覚資産",
     starLineA: "個人IPと",
     starLineB: "デジタル資産の入口。",
     starPills: [
-      "StarEpoch",
+      "ATLAS CHRONICLE",
       "Digital Avatar",
       "14 Albums",
       "286 Songs",
@@ -571,7 +571,7 @@ const musicPlatforms: PublicPlatform[] = [
   }
 ];
 const directoryLabels = {
-  cn: {title:"品牌官网与社交平台", websites:"官方网站", music:"昀赫音乐", incense:"观星纪沉香", research:"沉香研究所", social:"社交媒体", channels:"视频号二维码", platforms:"音乐平台"},
+  cn: {title:"品牌官网与社交平台", websites:"官方网站", music:"昀赫音乐", incense:"观星纪", research:"沉香研究所", social:"社交媒体", channels:"视频号二维码", platforms:"音乐平台"},
   en: {title:"Official sites & social channels", websites:"Official websites", music:"YUN H AI SOUND LAB", incense:"ASTRAL NOTES", research:"Incense Journal", social:"Social media", channels:"WeChat Channels QR code", platforms:"Music platforms"},
   ja: {title:"公式サイトとSNS", websites:"公式サイト", music:"YUN H AI SOUND LAB", incense:"ASTRAL NOTES", research:"沈香ジャーナル", social:"SNS", channels:"動画号QRコード", platforms:"音楽プラットフォーム"}
 } satisfies Record<Lang, Record<string,string>>;
@@ -586,7 +586,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-kicker">DIGITAL NETWORK / OFFICIAL CHANNELS</p>
     <h3>{labels.title}</h3>
     <div className="directory-websites" aria-label={labels.websites}>
-      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://stargaze.asia/assets/apple-touch-icon.png" alt="" loading="lazy" decoding="async"/><span><strong>{lang === "cn" ? "观星纪" : "ATLAS CHRONICLE"}</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a><a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://music.stargaze.asia/yunh-logo.webp" alt="" loading="lazy" decoding="async"/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
+      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://stargaze.asia/assets/apple-touch-icon.png" alt="" loading="lazy" decoding="async"/><span><strong>ATLAS CHRONICLE</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a><a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://music.stargaze.asia/yunh-logo.webp" alt="" loading="lazy" decoding="async"/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
       <a href="https://astralnotes.art/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://astralnotes.art/favicon.svg" alt="" loading="lazy" decoding="async"/><span><strong>{labels.incense}</strong><small>astralnotes.art</small></span><ArrowUpRight size={15}/></a>
       
     </div>
@@ -1757,7 +1757,7 @@ function App() {
                 <span className="core-ring ring-3" />
                 <span className="bio-slice bio-1">ADB-ID-001</span>
                 <span className="bio-slice bio-2">300B+</span>
-                <span className="bio-slice bio-3">StarEpoch</span>
+                <span className="bio-slice bio-3">ATLAS CHRONICLE</span>
                 <span className="bio-slice bio-4">30,000T+</span>
               </div>
               <div className="portrait-card portrait-sketch">
