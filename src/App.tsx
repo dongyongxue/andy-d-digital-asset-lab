@@ -595,7 +595,7 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-subtitle">{labels.platforms}</p>
     <p className="artist-credentials" style={{fontSize:"13px",lineHeight:1.65,opacity:.85,margin:"8px 0 14px",overflowWrap:"anywhere"}}>{lang === "cn" ? "腾讯音乐签约音乐人 · 网易云音乐签约音乐人 · 汽水音乐签约音乐人 · QQ音乐签约音乐人" : lang === "ja" ? "契約アーティスト：Tencent Music・NetEase Cloud Music・Qishui Music・QQ Music" : "Signed artist · Tencent Music · NetEase Cloud Music · Qishui Music · QQ Music"}</p>
     <div style={{margin:"0 0 12px"}}><a href="https://y.qq.com/n/ryqq_v2/singer/002MkCRk48Lt3i" target="_blank" rel="noopener noreferrer" style={{display:"inline-flex",alignItems:"center",gap:"4px",fontSize:"12px",lineHeight:1.5,color:"inherit",opacity:.9,textDecoration:"none",border:"1px solid currentColor",borderRadius:"999px",padding:"3px 8px",whiteSpace:"nowrap"}}><BadgeCheck size={14} aria-hidden="true"/>{lang === "cn" ? "认证信息" : lang === "ja" ? "認証情報" : "Verification"}</a></div>
-    <div className="platform-grid-list">{musicPlatforms.map(icon)}</div>
+    <div className="platform-grid-list music-platform-grid">{musicPlatforms.map(icon)}</div>
   </section>;
 }
 
@@ -1219,7 +1219,7 @@ function useActiveStage() {
 }
 
 function VisualStage({ activeStage }: { activeStage: number }) {
-  const stages = ["GENESIS", "SIGNAL", "ASSETS", "PROOF", "CAPITAL", "TRUST", "RESEARCH", "TOOLS", "STAREPOCH", "CONTACT"];
+  const stages = ["GENESIS", "SIGNAL", "ASSETS", "PROOF", "CAPITAL", "TRUST", "RESEARCH", "TOOLS", "ATLAS CHRONICLE", "CONTACT"];
   const displayStage = Math.min(stages.length - 1, activeStage);
   const nodes = [
     [12, 70],
@@ -1275,7 +1275,7 @@ function CinematicStarfall({ activeStage }: { activeStage: number }) {
     { year: 2021, label: "CITYMINE", x: 15, y: 70 },
     { year: 2022, label: "CIRCULAR", x: 82, y: 72 },
     { year: 2024, label: "AGENT", x: 42, y: 86 },
-    { year: 2025, label: "STAREPOCH", x: 60, y: 90 },
+    { year: 2025, label: "ATLAS CHRONICLE", x: 60, y: 90 },
     { year: 2026, label: "NOW", x: 94, y: 72 }
   ];
   const displayStage = Math.min(milestones.length - 1, activeStage);
@@ -1980,7 +1980,7 @@ function App() {
           <div className="content starepoch-layout">
             <div className="starepoch-copy">
               <div className="section-heading reveal">
-                <p className="eyebrow">STAREPOCH / IDENTITY LAYER</p>
+                <p className="eyebrow">ATLAS CHRONICLE / IDENTITY LAYER</p>
                 <h2 className="starepoch-title">
                   <span className="starepoch-title-main">
                     <span>{copy.starName}</span>
@@ -2023,6 +2023,11 @@ function App() {
                 .contact-matrix .contact-qr-frame--wechat { --qr-art-width:79.3%; }
                 .contact-matrix .contact-qr-frame--vein { --qr-art-width:96.6%; }
                 .directory-websites .directory-brand-logo { width:32px; height:32px; flex:0 0 32px; object-fit:contain; border-radius:6px; display:block; }
+                .directory-websites strong { min-width:0; overflow-wrap:anywhere; line-height:1.25; }
+                .music-platform-grid { grid-template-columns:repeat(7,minmax(0,1fr)); }
+                @media(min-width:761px) and (max-width:980px) { .directory-websites a { gap:8px; padding:12px; } .directory-websites strong { font-size:13px; } }
+                @media(max-width:760px) { .music-platform-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } .music-platform-grid > :nth-last-child(2) { grid-column:2; } .music-platform-grid > :last-child { grid-column:3; } }
+                @media(max-width:360px) { .music-platform-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .music-platform-grid > :nth-last-child(2), .music-platform-grid > :last-child { grid-column:auto; } }
                 @media(max-width:760px){ .contact-matrix .qr-specimen { --qr-size:124px; gap:14px; } }
                 @media(max-width:360px){ .contact-matrix .qr-specimen { grid-template-columns:minmax(0,1fr); } }
               `}</style>
