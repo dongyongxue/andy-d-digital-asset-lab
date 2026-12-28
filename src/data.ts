@@ -148,7 +148,7 @@ export const assetClasses: AssetClass[] = [
   {
     code: "ADB-ID-001",
     title: copy("身份资产", "Identity Asset", "アイデンティティ資産"),
-    signal: copy("董昀赫 / Andy D / 观星纪.StarEpoch / AI极客", "Dong Yunhe / Andy D / StarEpoch / AI geek", "董昀赫 / Andy D / StarEpoch / AIギーク"),
+    signal: copy("董昀赫 / Andy D / ATLAS CHRONICLE / AI极客", "Dong Yunhe / Andy D / ATLAS CHRONICLE / AI geek", "董昀赫 / Andy D / ATLAS CHRONICLE / AIギーク"),
     proof: "20Y+"
   },
   {
@@ -280,7 +280,7 @@ export const cases: CaseStudy[] = [
   {
     code: "ADB-IP-001",
     category: copy("个人IP", "Personal IP", "個人IP"),
-    title: copy("观星纪.StarEpoch数字资产", "StarEpoch Digital Asset System", "StarEpochデジタル資産システム"),
+    title: copy("ATLAS CHRONICLE数字资产", "ATLAS CHRONICLE Digital Asset System", "ATLAS CHRONICLEデジタル資産システム"),
     role: copy("制作个人数字分身网站、运营个人公众号、创作AI音乐并实践Agent工作流", "Built digital avatar site, operated official account, created AI music and practiced agent workflows", "個人デジタル分身サイト、公式アカウント運営、AI音楽制作、Agentワークフロー実践"),
     signal: "14 albums / 286 songs / Codex + OpenClaw + Hermes",
     asset: copy("个人IP、数字人、公众号、AI音乐、知识库、Agent与自动化工作流统一沉淀。", "Personal IP, digital avatar, official account, AI music, knowledge base, agents and automation workflows as one asset system.", "個人IP、デジタルアバター、公式アカウント、AI音楽、ナレッジベース、Agent、自動化を一体の資産体系として蓄積。")
