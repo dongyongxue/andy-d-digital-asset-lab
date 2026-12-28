@@ -586,8 +586,8 @@ function PlatformDirectory({lang}: {lang: Lang}) {
     <p className="directory-kicker">DIGITAL NETWORK / OFFICIAL CHANNELS</p>
     <h3>{labels.title}</h3>
     <div className="directory-websites" aria-label={labels.websites}>
-      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><Sparkles size={22}/><span><strong>{lang === "cn" ? "观星纪 B 面平台" : "ATLAS CHRONICLE"}</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a><a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><Music2 size={22}/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
-      <a href="https://astralnotes.art/" target="_blank" rel="noopener noreferrer"><Leaf size={22}/><span><strong>{labels.incense}</strong><small>astralnotes.art</small></span><ArrowUpRight size={15}/></a>
+      <a href="https://stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://stargaze.asia/assets/apple-touch-icon.png" alt="" loading="lazy" decoding="async"/><span><strong>{lang === "cn" ? "观星纪 B 面平台" : "ATLAS CHRONICLE"}</strong><small>stargaze.asia</small></span><ArrowUpRight size={15}/></a><a href="https://music.stargaze.asia/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://music.stargaze.asia/yunh-logo.webp" alt="" loading="lazy" decoding="async"/><span><strong>{labels.music}</strong><small>music.stargaze.asia</small></span><ArrowUpRight size={15}/></a>
+      <a href="https://astralnotes.art/" target="_blank" rel="noopener noreferrer"><img className="directory-brand-logo" src="https://astralnotes.art/favicon.svg" alt="" loading="lazy" decoding="async"/><span><strong>{labels.incense}</strong><small>astralnotes.art</small></span><ArrowUpRight size={15}/></a>
       
     </div>
     <p className="directory-subtitle"><a href="https://astralnotes.art/research/" target="_blank" rel="noopener noreferrer">{labels.research} · astralnotes.art/research</a></p><p className="directory-subtitle">{labels.social}</p>
@@ -2016,9 +2016,19 @@ function App() {
               ))}
             </div>
             <div className="contact-matrix">
+              <style>{`
+                .contact-matrix .qr-specimen { --qr-size: 136px; grid-template-columns: var(--qr-size) minmax(0, 1fr); }
+                .contact-matrix .contact-qr-frame { display:grid; place-items:center; width:var(--qr-size); height:var(--qr-size); padding:0; background:#fff; border-radius:8px; box-shadow:0 14px 44px rgba(34,38,34,.08); overflow:hidden; }
+                .contact-matrix .contact-qr-frame img { display:block; width:var(--qr-art-width); height:auto; max-width:none; margin:0; object-fit:contain; border-radius:0; box-shadow:none; }
+                .contact-matrix .contact-qr-frame--wechat { --qr-art-width:79.3%; }
+                .contact-matrix .contact-qr-frame--vein { --qr-art-width:96.6%; }
+                .directory-websites .directory-brand-logo { width:32px; height:32px; flex:0 0 32px; object-fit:contain; border-radius:6px; display:block; }
+                @media(max-width:760px){ .contact-matrix .qr-specimen { --qr-size:124px; gap:14px; } }
+                @media(max-width:360px){ .contact-matrix .qr-specimen { grid-template-columns:minmax(0,1fr); } }
+              `}</style>
               <div className="contact-ledger">
                 <article className="qr-specimen">
-                  <img src="./wechat-qr.jpg" alt={copy.wechatAlt} />
+                  <div className="contact-qr-frame contact-qr-frame--wechat"><img src="./wechat-qr.jpg" alt={copy.wechatAlt} /></div>
                   <div>
                     <span>ADB-CONTACT-001</span>
                     <strong>{copy.wechatTitle}</strong>
@@ -2026,7 +2036,7 @@ function App() {
                   </div>
                 </article>
                 <article className="qr-specimen">
-                  <img src="./vein-notes-qr.png" alt={copy.starepochAlt} />
+                  <div className="contact-qr-frame contact-qr-frame--vein"><img src="./vein-notes-qr.png" alt={copy.starepochAlt} /></div>
                   <div>
                     <span>ADB-VEIN-NOTES-QR</span>
                     <strong>{copy.starepochTitle}</strong>
