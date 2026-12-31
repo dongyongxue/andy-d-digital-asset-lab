@@ -1083,8 +1083,8 @@ function useMotionSystem(setProgress: (progress: number) => void) {
 }
 
 function LivingSystem() {
-  const years = Array.from({ length: 2026 - 1984 + 1 }, (_, index) => 1984 + index);
-  const keyYears = new Set([1984, 2003, 2009, 2014, 2022, 2025, 2026]);
+  const years = Array.from({ length: 2027 - 1984 + 1 }, (_, index) => 1984 + index);
+  const keyYears = new Set([1984, 2003, 2009, 2014, 2022, 2025, 2027]);
   const keyYearLayout: Partial<Record<number, { x: number; y: number; rot: number }>> = {
     1984: { x: 4, y: 64, rot: -8 },
     2003: { x: 34, y: 47, rot: -3 },
@@ -1092,7 +1092,7 @@ function LivingSystem() {
     2014: { x: 61, y: 50, rot: 6 },
     2022: { x: 76, y: 38, rot: -5 },
     2025: { x: 88, y: 58, rot: 3 },
-    2026: { x: 96, y: 42, rot: -2 }
+    2027: { x: 96, y: 42, rot: -2 }
   };
 
   return (
@@ -1149,7 +1149,7 @@ function LivingSystem() {
       </div>
       <div className="ledger-ribbon ribbon-a" />
       <div className="ledger-ribbon ribbon-b" />
-      <div className="living-label label-a">LIVING VALUE ORGANISM / 1984-2026</div>
+      <div className="living-label label-a">LIVING VALUE ORGANISM / 1984-2027</div>
       <div className="living-label label-b">ENCODED ASSET SPECIMENS / STAR EPOCH</div>
     </div>
   );
@@ -1276,13 +1276,13 @@ function CinematicStarfall({ activeStage }: { activeStage: number }) {
     { year: 2022, label: "CIRCULAR", x: 82, y: 72 },
     { year: 2024, label: "AGENT", x: 42, y: 86 },
     { year: 2025, label: "ATLAS CHRONICLE", x: 60, y: 90 },
-    { year: 2026, label: "NOW", x: 94, y: 72 }
+    { year: 2027, label: "NOW", x: 94, y: 72 }
   ];
   const displayStage = Math.min(milestones.length - 1, activeStage);
   const milestoneMap = new Map(milestones.map((milestone) => [milestone.year, milestone]));
-  const yearTrail = Array.from({ length: 2026 - 1984 + 1 }, (_, index) => {
+  const yearTrail = Array.from({ length: 2027 - 1984 + 1 }, (_, index) => {
     const year = 1984 + index;
-    const progress = index / (2026 - 1984);
+    const progress = index / (2027 - 1984);
     const milestone = milestoneMap.get(year);
     const driftX = 4 + progress * 92 + Math.sin(progress * Math.PI * 5.1) * 11;
     const driftY = 7 + progress * 88 + Math.cos(progress * Math.PI * 3.7) * 8;
