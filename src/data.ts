@@ -396,6 +396,7 @@ export const roleGroups: RoleGroup[] = [
     items: [
       copy("天津天狮大学副教授", "Associate Professor at Tiens University", "天津天獅大学 副教授"),
       copy("天津商业大学创业导师", "Entrepreneurship Mentor at Tianjin University of Commerce", "天津商業大学 起業メンター"),
+      copy("北京科技大学创新创业导师", "Innovation and Entrepreneurship Mentor at University of Science and Technology Beijing", "北京科技大学 イノベーション・起業メンター"),
       copy("中俄文化艺术中心特聘专家", "Special Expert at China-Russia Culture and Art Center", "中露文化芸術センター 特聘専門家"),
       copy("爱印途儿童帮扶中心副理事长", "Vice Chairman of Ai Yintu Children Support Center", "愛印途児童支援センター 副理事長"),
       copy("天津梧桐金融俱乐部联合发起人", "Co-founder of Tianjin Wutong Finance Club", "天津梧桐金融クラブ 共同発起人")
